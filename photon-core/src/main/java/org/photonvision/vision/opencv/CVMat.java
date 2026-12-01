@@ -87,7 +87,8 @@ public class CVMat implements Releasable {
         allMats.add(tracker);
 
         if (shouldPrint) {
-            logger.trace("CVMat" + matId + " allocated - count: " + allMats.size() + tracker.allocTrace);
+            logger.trace(
+                    "CVMat" + matId + " allocated - count: " + allMats.size() + tracker.allocTrace);
         }
     }
 
@@ -216,7 +217,7 @@ public class CVMat implements Releasable {
 
     // Paranoia
     @Override
-    @SuppressWarnings("deprecation")
+    @SuppressWarnings("removal")
     protected void finalize() throws Throwable {
         try {
             if (!released) {
